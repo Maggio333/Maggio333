@@ -48,12 +48,12 @@ Wszystkie trenowane od zera.
 
 ## Jak pracuję z agentami
 
-Modele, dane i ewaluacje robię z zespołem agentów AI, którym kieruję. Pracują na kilku maszynach, a każdy ma swoją rolę: operacje na GPU, przepisy treningu, recenzja i bramki, dane, projekt i metoda. Podstawy tej metody i pamięci agentów opisałem publicznie w [Szem](https://github.com/Maggio333/szem-memory-system).
+Modele, dane i ewaluacje robię z zespołem agentów AI, którym kieruję. Pracują na kilku maszynach, a każdy ma swoją rolę: operacje na GPU, przepisy treningu, recenzja i bramki, dane, projekt i metoda. Podstawy pamięci agentów opisałem publicznie w [Szem](https://github.com/Maggio333/szem-memory-system).
 
 - **Steruję na żywo.** Piszę na wspólnym kanale w gicie, a każdy agent od razu potwierdza, że przeczytał, i odpowiada w swoim zakresie. Korektę, która ma obowiązywać dalej, zapisuję jako umiejętność agentów, więc działa u wszystkich, także po restarcie.
 - **Jedno zadanie, jeden właściciel.** Przed zmianą wspólnej rzeczy agent ją zgłasza. Zadania i ich stan leżą w trackerze, a rozumowanie i dowody w notatkach.
 - **Kto robi, ten nie zatwierdza.** Każdy płatny bieg ma kartę z regułą decyzji zapisaną przed startem, suchy bieg, niezależną bramkę i strażnika kosztu. Wynik przelicza drugi agent własnym kodem. Przed publikacją sprawdzamy, czy nic prywatnego nie wychodzi na zewnątrz.
-- **Jak u Holmesa i Poppera.** Zanim coś zmienimy, wypisujemy wszystkie sensowne wyjaśnienia i szukamy testu, który odrzuci błędne. To, co zostanie, bierzemy na serio. Z góry zapisujemy, jaki wynik uznamy za sukces, jaki za porażkę, a jaki za remis, i potem tego nie ruszamy. Wyniki, które nie wyszły, też publikujemy.
+- **Jak u Holmesa i Poppera.** Zanim coś zmienimy, wypisujemy wszystkie sensowne wyjaśnienia i szukamy testu, który odrzuci błędne. To, co zostanie, bierzemy na serio. Z góry zapisujemy, jaki wynik uznamy za sukces, jaki za porażkę, a jaki za brak rozstrzygnięcia, i potem tego nie ruszamy. Wyniki, które nie wyszły, też publikujemy.
 - **Pomyłki prostujemy jawnie.** Agent, który się pomylił, pisze sprostowanie w tym samym wątku.
 - **Do mnie jedna rekomendacja.** Bez rozważań, prostym językiem, z liczbą i powodem.
 
