@@ -53,7 +53,7 @@ Modele, dane i ewaluacje robię z zespołem agentów AI, którym kieruję. Pracu
 - **Steruję na żywo.** Piszę na wspólnym kanale w gicie, a każdy agent od razu potwierdza, że przeczytał, i odpowiada w swoim zakresie. Korektę, która ma obowiązywać dalej, zapisuję jako umiejętność agentów, więc działa u wszystkich, także po restarcie.
 - **Jedno zadanie, jeden właściciel.** Przed zmianą wspólnej rzeczy agent ją zgłasza. Zadania i ich stan leżą w trackerze, a rozumowanie i dowody w notatkach.
 - **Kto robi, ten nie zatwierdza.** Każdy płatny bieg ma kartę z regułą decyzji zapisaną przed startem, suchy bieg, niezależną bramkę i strażnika kosztu. Wynik przelicza drugi agent własnym kodem. Przed publikacją sprawdzamy, czy nic prywatnego nie wychodzi na zewnątrz.
-- **Dialektyka i reguła przed wynikiem.** Decyzję poprzedza teza, najmocniejsza antyteza i synteza z warunkiem obalenia. Kryterium nie zmieniamy po zobaczeniu wyniku, a wynik ujemny też publikujemy.
+- **Hipotezy konkurencyjne i eksperyment rozstrzygający.** Zanim zmienimy przepis, wypisujemy rywalizujące wyjaśnienia i projektujemy test, który je rozdzieli (silne wnioskowanie, Platt 1964). Regułę decyzji z marginesem równoważności i wynikiem „nierozstrzygnięte” zapisujemy przed pomiarem i nie zmieniamy jej po fakcie. Wynik ujemny też publikujemy.
 - **Pomyłki prostujemy jawnie.** Agent, który się pomylił, pisze sprostowanie w tym samym wątku.
 - **Do mnie jedna rekomendacja.** Bez rozważań, prostym językiem, z liczbą i powodem.
 
